@@ -1,0 +1,18 @@
+<resources>
+
+<string-array name="interval_unit_options">
+<item>Mins</item>
+<item>Hours</item>
+</string-array>
+
+<string-array name="tts_language_options">
+<item>English UK</item>
+<item>English US</item>
+</string-array>
+
+<string name="screen_text_service_description">Lets the Floating Multi-action Button copy the text on your screen to the clipboard, and lets the Clipboard overlay paste into the text field you are using. The screen is only used when you use one of these.</string>
+
+<string name="touch_app_detect_service_description">Tells the app when the phone is being used and which app is open, for the phone-in-use volume limit, Auto-activate, the Auto–Rotate Helper and the Last Activity history. It also notices presses of the volume buttons, only when the peek on volume button option of the floating button is on, and never changes them. It does not read what is on your screen.</string>
+<string name="clipboard_reader_service_description">Lets Clipboard History read text you copy in other apps (Android 10 and newer only lets the app in focus read the clipboard). It briefly opens a see-through screen, reads the clipboard and closes. It does not read what is on your screen.</string>
+
+</resources>

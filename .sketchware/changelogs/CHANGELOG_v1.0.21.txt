@@ -1,0 +1,504 @@
+NBW3 CHANGELOG v1.0.21  (newest entry on top; see AI_VERSIONING_README.txt for the rules)
+================================================================================
+
+v1.0.21u99 (versionCode 102199) - 2027-01-01
+- Slice use is recorded only while "Arrange slices by last used" is on.
+- Not compiled / not tested.
+
+v1.0.21u98 (versionCode 102198) - 2027-01-01
+- Expanded Menu: "Arrange slices by last used" (off by default), after the haptic checkbox.
+- Not compiled / not tested.
+
+v1.0.21u97 (versionCode 102197) - 2027-01-01
+- APP APK UPDATE DETECTED! dialogs: all frame and title bar lines back to the cyan-blue (#40C4FF).
+- Not compiled / not tested.
+
+v1.0.21u96 (versionCode 102196) - 2027-01-01
+- APP APK UPDATE DETECTED! dialogs: frame and title bar lines all vivid green-teal; the X is red.
+- Not compiled / not tested.
+
+v1.0.21u95 (versionCode 102195) - 2027-01-01
+- APP APK UPDATE DETECTED! dialogs: 2 dp blue frame, black inner lines, blue-grey title bar, near-black close box with a white X.
+- Not compiled / not tested.
+
+v1.0.21u94 (versionCode 102194) - 2027-01-01
+- APP APK UPDATE DETECTED! dialogs: close box in the Notification Alert's color, with a red X.
+- Not compiled / not tested.
+
+v1.0.21u93 (versionCode 102193) - 2027-01-01
+- APP APK UPDATE DETECTED! dialogs: frame, title bar and close box use the Notification Alert window's exact sizes.
+- Not compiled / not tested.
+
+v1.0.21u92 (versionCode 102192) - 2027-01-01
+- APP APK UPDATE DETECTED! dialogs: title bar, borders, close box and X sized from the reference picture.
+- Not compiled / not tested.
+
+v1.0.21u91 (versionCode 102191) - 2027-01-01
+- APP APK UPDATE DETECTED! dialogs: thick square light grey borders, large yellowish X in a near-black box, slate title bar.
+- Not compiled / not tested.
+
+v1.0.21u90 (versionCode 102190) - 2027-01-01
+- APP APK UPDATE DETECTED! dialogs: boxed title bar with the blinking title and a full-height close square.
+- Not compiled / not tested.
+
+v1.0.21u89 (versionCode 102189) - 2027-01-01
+- APP APK UPDATE DETECTED! dialogs: the outer border is solid.
+- Not compiled / not tested.
+
+v1.0.21u88 (versionCode 102188) - 2027-01-01
+- Video players are checked every 15 s.
+- The log says when a suspected video player is in front and when it keeps the screen awake.
+- Not compiled / not tested.
+
+v1.0.21u87 (versionCode 102187) - 2027-01-01
+- APP APK UPDATE DETECTED! dialogs: the close button is a square with a solid border.
+- Not compiled / not tested.
+
+v1.0.21u86 (versionCode 102186) - 2027-01-01
+- Video players are checked every 30 s (was 10 s); a session ends after two missed checks.
+- Not compiled / not tested.
+
+v1.0.21u85 (versionCode 102185) - 2027-01-01
+- Video players: no minimum duration any more. A player keeping the screen on (checked every 10 s) leaves one record per visit.
+- Not compiled / not tested.
+
+v1.0.21u84 (versionCode 102184) - 2027-01-01
+- Fixed the compile error in flashAboutButton.
+- About the App: removed the top-right X added in u81; still floating when allowed, dragged by the title, Back closes it.
+- Button tap effect: 190 ms.
+- A long video session now leaves one record with its screenshot.
+- Not compiled / not tested.
+
+v1.0.21u83 (versionCode 102183) - 2027-01-01
+- Overflow menu: Terminate the App, after Hide the App.
+- Last Activity: "Attempt to Limit Video Player Screenshots" (off by default): 5+ minutes of a video player keeping the screen on keeps one screenshot.
+- Last Activity: "Keep Updating Last Screenshot" (off by default) for apps at their daily limit.
+- Not compiled / not tested.
+
+v1.0.21u82 (versionCode 102182) - 2027-01-01
+- Back closes the floating About window (tap the window first if you have tapped something behind it).
+- Not compiled / not tested.
+
+v1.0.21u81 (versionCode 102181) - 2027-01-01
+- About the App opens as a floating window (drag it by the title bar) when "Draw over other apps" is allowed; otherwise the dialog as before.
+- The floating window has a close button at the top right with a solid border.
+- Updated the project list record to match the version.
+- Not compiled / not tested.
+
+v1.0.21u80 (versionCode 102180) - 2027-01-01 (second zip, version kept)
+- Added the project list record (.sketchware/mysc/list/608/project) so Sketchware shows this version.
+- Not tested on a device.
+
+v1.0.21u80 (versionCode 102180) - 2026-12-31
+- Clipboard overlay, title bar mode: hold (instead of double tap) the minimize box to bring back the full window.
+- Not compiled / not tested.
+
+v1.0.21u79 (versionCode 102179) - 2026-12-31
+- Clipboard overlay, title bar mode: double tap the title or the minimize box to bring back the full window.
+- Clipboard overlay: hold Delete to delete an item permanently (asks first).
+- Paste and Paste into app: insert directly without the clipboard where possible; otherwise copy and paste as before.
+- Not compiled / not tested.
+
+v1.0.21u76 (versionCode 102176) - 2026-12-31
+- Clipboard overlay: haptic feedback on every button, the paste menu, button-only mode and the title bar double tap.
+- Not compiled / not tested.
+
+v1.0.21u75 (versionCode 102175) - 2026-12-31
+- Clipboard overlay, button-only mode: background is more see-through (70% opaque).
+- Not compiled / not tested.
+
+v1.0.21u74 (versionCode 102174) - 2026-12-31
+- Clipboard overlay: the scroll buttons now read Scroll↑ and Scroll↓.
+- Button-only mode: background is more opaque (80% to 95%).
+- Not compiled / not tested.
+
+v1.0.21u73 (versionCode 102173) - 2026-12-31
+- Clipboard overlay: new Paste button (Copy, Paste, Scroll Up, Scroll Down, Delete) with a menu: Paste, Paste into <app>, Paste using Root, Paste to replace.
+- Narrow windows: the five icons shrink to fit.
+- "Paste into" and "Paste to replace" need the "nbw3: Copy Screen Text" accessibility service.
+- Not compiled / not tested.
+
+v1.0.21u72 (versionCode 102172) - 2026-12-31
+- Clipboard overlay: lettering and icons also turn white when tapped, and the tap color stays 100 ms after release before the button acts.
+- Not compiled / not tested.
+
+v1.0.21u71 (versionCode 102171) - 2026-12-31
+- Clipboard overlay: buttons change color while pressed (blue; red for Delete and close).
+- Not compiled / not tested.
+
+v1.0.21u70 (versionCode 102170) - 2026-12-31
+- Clipboard overlay: the paste button's background is now 20% transparent.
+- Log now shows the overlay mode when saved and when restored, to trace the paste button not being remembered (cause not found yet).
+- Not compiled / not tested.
+
+v1.0.21u69 (versionCode 102169) - 2026-12-31
+- Clipboard overlay: double tapping the title now also centers the window.
+- Not compiled / not tested.
+
+v1.0.21u68 (versionCode 102168) - 2026-12-31
+- Clipboard overlay: the paste button is now the size of the title bar's buttons (26 x 24 dp).
+- Not compiled / not tested.
+
+v1.0.21u67 (versionCode 102167) - 2026-12-31
+- Clipboard overlay: the title bar's button that switches to the paste button now shows "_" instead of nested squares.
+- The paste button is a solid bordered square (48 dp) with a clearer clipboard picture.
+- Not compiled / not tested.
+
+v1.0.21u66 (versionCode 102166) - 2026-12-31
+- Clipboard overlay: three modes: full window, title bar (nested-square button), and a square paste button that opens the full window.
+- Double tap the "Clipboard History" title on the full window to reset its size to half the screen.
+- Not compiled / not tested.
+
+v1.0.21u65 (versionCode 102165) - 2026-12-31
+- Clipboard overlay: the entry buttons are left-aligned again.
+- Words and icons now switch while you drag the resize grip; scroll positions are kept after resizing.
+- Not compiled / not tested.
+
+v1.0.21u64 (versionCode 102164) - 2026-12-31
+- Clipboard overlay: the four entry buttons are centered, and turn into icons when the window is too narrow for the words.
+- Not compiled / not tested.
+
+v1.0.21u63 (versionCode 102163) - 2026-12-31
+- Clipboard overlay: the entry buttons now read "Scroll Up" and "Scroll Down".
+- Not compiled / not tested.
+
+v1.0.21u62 (versionCode 102162) - 2026-12-31
+- Clipboard overlay: the entry scroll buttons now read "Up" and "Down" instead of triangles.
+- Not compiled / not tested.
+
+v1.0.21u61 (versionCode 102161) - 2026-12-31
+- Clipboard overlay: tapping an entry's text now switches between 4 and 34 lines, reading the full text when opened.
+- Not compiled / not tested.
+
+v1.0.21u60 (versionCode 102160) - 2026-12-31
+- Clipboard overlay: each entry has its own scroll arrows next to Copy and Delete, scrolling that entry's text.
+- Removed the list-wide Scroll Up / Scroll Down row from u59.
+- Not compiled / not tested.
+
+v1.0.21u59 (versionCode 102159) - 2026-12-31
+- Clipboard overlay: new Scroll Up and Scroll Down buttons above the pager.
+- Clipboard overlay: tapping an entry's text shows up to 8 lines instead of 4; tap again to shrink.
+- About the App: the tap flash lasts 250 ms (was 300 ms).
+- Not compiled / not tested.
+
+v1.0.21u58 (versionCode 102158) - 2026-12-29
+- Fixed: after TERMINATE THE APP, a pending Last Activity record or screenshot is dropped instead of being saved.
+- Not compiled / not tested.
+
+v1.0.21u57 (versionCode 102157) - 2026-12-29
+- Fixed: after TERMINATE THE APP, Clipboard History, Notification History and Touch & App Detector stay quiet until the app or its notification service starts again (Android keeps their system services bound).
+- Fixed: TERMINATE THE APP also stops the clipboard overlay.
+- Changed: the CautionPopUp "OK" button now says "OPEN".
+- Not compiled / not tested.
+
+v1.0.21u56 (versionCode 102156) - 2026-12-28
+- Changed: "Remember hidden state on app start up" moved above the divider, with the other three hidden state checkboxes.
+- Changed: FloatingMuteSettingsCard, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u55 (versionCode 102155) - 2026-12-28
+- Added: "Remember hidden state on app start up" (default on, Floating Mute Button settings, hidden state). A button closed while hidden starts hidden after one peek with the hidden-state ripples.
+- Changed: ExtraSettings, FloatingMuteSettingsCard, FloatingMuteService, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u54 (versionCode 102154) - 2026-12-27
+- Changed: play button runs the whole alert sound event (vibration, sound, repeats) with the values shown; tighter gap to "Sound file".
+- Added: screen off / locked: volume raised to 85 % if lower, 500 ms wait, restored afterwards unless changed; "ms between repeats" (50-3000, default 1250).
+- Changed: Repeat Times 0 + SAVE switches Sound off; sound spinner and repeat settings are disabled while Sound is off.
+- Changed: AlertSound, AlertSettingsDialog, AlertWindow, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u53 (versionCode 102153) - 2026-12-27
+- Added: border and dropdown arrow on the alert sound spinner; border on its list and thin lines between the sounds.
+- Changed: AlertSettingsDialog, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u52 (versionCode 102152) - 2026-12-27
+- Changed: alert sound dropdown list limited to 230 dp (about 40% less), scrolls. Play button lines up with the labels above.
+- Changed: AlertSettingsDialog, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u51 (versionCode 102151) - 2026-12-27
+- Changed: alert sound spinner 30% narrower with shorter dropdown rows.
+- Added: orange play button before "Sound file"; it becomes a stop button and plays the selected sound.
+- Changed: AlertSettingsDialog, AlertSound, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u50 (versionCode 102150) - 2026-12-27
+- Fixed build errors: ClipboardOverlayService had lost its public methods (canDraw, start, stop, refreshSettings, isEnabledInPrefs) in u45.
+- Changed: ClipboardOverlayService, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u49 (versionCode 102149) - 2026-12-27
+- Changed: the "Default" alert style is shown as "AlertBoard".
+- Changed: AlertSettingsDialog, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u48 (versionCode 102148) - 2026-12-27
+- Changed: the "SystemAlert" alert style is shown as "CautionPopUp"; sign flashes per second now up to 5.
+- Changed: AlertSettingsDialog, SystemAlertWindow, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u47 (versionCode 102147) - 2026-12-27
+- Added: "Sign flashes per second" (1-3, default 1 as before) for the SystemAlert caution sign.
+- Changed: AlertSettingsDialog, SystemAlertWindow, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u46 (versionCode 102146) - 2026-12-27
+- Added (Notification Alerts Settings): "Notification Alerts over lockscreen" (off; needs Touch & App Detector), sound file spinner, "Repeat Sounds" (1250 ms gap), "Repeat Times" (-1 forever, 0 ignored, max 100).
+- Changed: About dialog tap flash 500 ms -> 300 ms.
+- New: AlertSound.java. Changed: AlertSettingsDialog, AlertWindow, SystemAlertWindow, OverlayHost, MainActivity, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u45 (versionCode 102145) - 2026-12-27
+- Fixed: accessibility windows (FMB and pie, auto-rotate tile, Clipboard History overlay, alerts) showed over the lock screen. While the phone is locked or the screen is off they are now normal overlays, under the lock screen; on unlock they move back.
+- Changed: OverlayHost, FloatingMuteService, ClipboardOverlayService, AlertWindow, SystemAlertWindow, UnsetRotateTile, TouchAppDetectService, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u44 (versionCode 102144) - 2026-12-26
+- Fixed: both notification alert overlays were too wide in landscape. Their width now follows the screen's short side, so it matches portrait.
+- Changed: AlertWindow, SystemAlertWindow, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u43 (versionCode 102143) - 2026-12-26
+- Added: About the App tap flashes (500 ms, then the action). Check for Updates: pink #FF4394 border, text and faint fill; Close: light orange; copy icon, email and WhatsApp number: pink foreground.
+- Changed: MainActivity, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u42 (versionCode 102142) - 2026-12-26
+- Changed: the Clipboard History overlay's "Use the Accessibility window" option moved to Clipboard History > Settings, with the other overlay options. Takes effect the next time the overlay opens.
+- Changed: ClipboardHistoryPage, FloatingMuteSettingsCard, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u41 (versionCode 102141) - 2026-12-26
+- Added: three "Accessibility window" checkboxes (default on, Floating Mute Button settings): button and menu, Clipboard History overlay, notification alerts (both styles). Used while the Touch & App Detector is on.
+- New: OverlayHost.java.
+- Changed: ExtraSettings, FloatingMuteSettingsCard, FloatingMuteService, ClipboardOverlayService, AlertWindow, SystemAlertWindow, TouchAppDetectService, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u40 (versionCode 102140) - 2026-12-26
+- Added: checkbox "Use the Accessibility window" (default on, before "Allow overlay to snap..."). With the Touch & App Detector on, the alternative auto-rotate tile is an accessibility overlay, so screens that hide normal overlays do not hide it. Otherwise it works as before.
+- Changed: ExtraSettings, ExtraSettingsPage, TouchAppDetectService, UnsetRotateTile, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u39 (versionCode 102139) - 2026-12-26
+- Added: checkbox "Double tap EM screenshot slice: hide FMB, screenshot, bring it back invisible" (default on, below the hold checkbox). Off: a single tap has no 0.3 s wait.
+- Changed: ExtraSettings, FloatingMuteSettingsCard, PieMenuView, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u38 (versionCode 102138) - 2026-12-26
+- Added: double tap on the Take Screenshot slice of the Expanded Menu hides the floating button completely, takes the screenshot at once (no countdown), and brings the button back 3 s later in its invisible state.
+- A single tap on that slice now waits about 0.3 s to see whether a second tap follows.
+- Changed: PieMenuView, FloatingMuteService, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u37 (versionCode 102137) - 2026-12-25
+- Fixed: compile error in LastActivityViewer (usedLines is now static).
+- Not compiled / not tested on the phone.
+
+v1.0.21u36 (versionCode 102136) - 2026-12-25
+- Added: in Last Activity, every entry with a screenshot shows "Per-day Screenshot limit @ used/limit: Reset / Increase / Decrease" (teal label).
+- Past days use the app's permanent limit; only the latest Reset is known. Deleted records are not counted.
+- Changed: LastActivityViewer, LastActivityFilters, LastActivityDb, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u35 (versionCode 102135) - 2026-12-25
+- Changed: the SystemAlert window's outer border is 3 dp with square corners.
+- Changed: SystemAlertWindow, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u34 (versionCode 102134) - 2026-12-25
+- Changed: tapping the app icon in the SystemAlert window does the same as OK.
+- Changed: SystemAlertWindow, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u33 (versionCode 102133) - 2026-12-25
+- Changed: SystemAlert window has a thicker outer border (4 dp).
+- Added: the message shows at most 3 lines; tapping a cut-off message opens it with smaller, scrollable text and the window up to 20% taller.
+- Changed: SystemAlertWindow, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u32 (versionCode 102132) - 2026-12-25
+- Changed: SystemAlert window redrawn: rounded corners, new header and caution sign, the message and time in a speech bubble.
+- Changed: the message reads "Title: text" when the title has the phrase, else only the text.
+- Changed: tapping the message or icon no longer does anything; OK opens the notification and closes the alert.
+- Changed: AlertEngine, SystemAlertWindow, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u31 (versionCode 102131) - 2026-12-25
+- Changed: the notification alert shows only the lines that contain the found phrase, without the notification title (the title is shown only when the phrase is found nowhere else).
+- Changed: AlertEngine, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u30 (versionCode 102130) - 2026-12-25
+- Added: holding the button while the Expanded Menu is open does its hold action (checkbox, on by default).
+- Added: holding the Copy Screen Text slice starts a 6 s countdown (checkbox, off by default); tap the slice to cancel.
+- Changed: ExtraSettings, FloatingMuteSettingsCard, PieMenuView, FloatingMuteService, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u29 (versionCode 102129) - 2026-12-25
+- Changed: root commands (clipboard root read, screenshots, GPS, root checks, page actions) run in the one shared root shell, to cut down the Magisk toasts.
+- Changed: the shell closes after 10 minutes without commands or touches, or with the screen off after 2 minutes without a command; it reopens for the next command.
+- Not moved: the battery reader's shell and the one-time root setup after an update keep their own.
+- Changed: RootSession, ClipboardRootReader, ScreenshotTools, FloatingMuteService, GpsFix, AlertWindow, NotificationHistoryPage, ClipboardHistoryPage, MainActivity, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u28 (versionCode 102128) - 2026-12-25
+- Floating notification alert: long text ends with "..." instead of being cut off; space added above OK.
+- The app icon stays in view beside the text. Tapping the text opens the notification as before.
+- Not compiled / not tested.
+
+v1.0.21u27 (versionCode 102127) - 2026-12-25
+- Version raised for testing the website updater. No other changes.
+- Not compiled / not tested.
+
+v1.0.21u26 (versionCode 102126) - 2026-12-24
+- Changed: the Close button of the About the App dialog has the same cyan text and outline as Check for Updates (was light green).
+- Changed: MainActivity, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u25 (versionCode 102125) - 2026-12-24
+- Changed: the "★ Favorite" marker in Clipboard History is a vivid hot pink (#FF5C85 -> #FF1466).
+- Changed: ClipboardHistoryPage, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u24 (versionCode 102124) - 2026-12-24
+- Changed: the Close button of the About the App dialog is outlined like Check for Updates, in light green (#90EE90).
+- Changed: the "★ Favorite" marker in Clipboard History is 20% brighter (#FF3366 -> #FF5C85).
+- Changed: MainActivity, ClipboardHistoryPage, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u23 (versionCode 102123) - 2026-12-23
+- Changed: the text of favorite clips is back to its normal color; only the "★ Favorite" marker is hot pink red (#FF3366).
+- Changed: ClipboardHistoryPage, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u22 (versionCode 102122) - 2026-12-23
+- Changed: the star and the word Favorite under a favorite clip are hot pink red (#FF3366) too.
+- Changed: ClipboardHistoryPage, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u21 (versionCode 102121) - 2026-12-23
+- Changed: in the Clipboard History list, the text of clips marked as Favorite is hot pink red (#FF3366).
+- Changed: ClipboardHistoryPage, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u20 (versionCode 102120) - 2026-12-23
+- Changed: the outer border of the Notification Alerts Settings window is 2 dp (was 3 dp), like the line under the title, and both are 30% less green (0xFF3D9A97 instead of the mint 0xFF3DDC97).
+- Changed: AlertSettingsDialog, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u19 (versionCode 102119) - 2026-12-23
+- Changed: the title bar of the Notification Alerts Settings window has a 2 dp bottom border in the mint of the window border.
+- Changed: AlertSettingsDialog, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u18 (versionCode 102118) - 2026-12-23
+- Changed: the Notification Alerts Settings window is more compact: 60% of the screen height (was 72%), smaller text, rows and boxes, less rounded corners (3 dp), smaller CANCEL / SAVE buttons (34 dp high).
+- Changed: its title gradient is another 20% darker and the title text is smaller.
+- Changed: AlertSettingsDialog, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u17 (versionCode 102117) - 2026-12-23
+- Changed: the backgrounds of the phrase boxes (Filter Out Notifications that contain a Phrase, Alert on Phrase, also in selection mode) are another 30% darker. Borders unchanged.
+- Changed: NotificationHistoryPage, AlertPhraseSection, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u16 (versionCode 102116) - 2026-12-23
+- Changed: only the background of the phrase boxes is darker (Filter Out Notifications that contain a Phrase, Alert on Phrase); the border of the Filter Out box is back to its u14 color.
+- Changed: NotificationHistoryPage, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u15 (versionCode 102115) - 2026-12-23
+- Changed: the boxes that list the phrases (Filter Out Notifications that contain a Phrase, Alert on Phrase) have darker colors.
+- Changed: the Notification Alerts Settings title has a darker gradient and is centered.
+- New: holding the "Alert UI" box (or its row) hides the settings window and shows a sample alert ("Alert UI Preview") in the style picked in the box (Default or SystemAlert), with the saved settings; the settings window comes back when the sample is closed (or after 30 s).
+- Changed: tapping the header of the app opens the Main Services page only on the logo, the app name and the subtitle, not on the empty space (the two texts are as wide as their text).
+- Changed: the Close button of the About the App dialog is 50% transparent.
+- Changed: NotificationHistoryPage, AlertPhraseSection, AlertSettingsDialog, AlertWindow, SystemAlertWindow, MainActivity, main.xml, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u14 (versionCode 102114) - 2026-12-23
+- Changed: SystemAlert windows can be dragged by the title bar and have square corners.
+- Changed: SystemAlertWindow, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u13 (versionCode 102113) - 2026-12-23
+- New: SystemAlert UI settings (auto close, default 15 minutes; size; text size; colors; caution sign and blinking; app logo).
+- Changed: SystemAlert no longer uses the Default UI's auto-dismiss seconds.
+- Changed: SystemAlertWindow, AlertSettingsDialog, SettingsBackup, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u12 (versionCode 102112) - 2026-12-23
+- New: setting "Alert UI" (first in Notification Alerts Settings): Default or SystemAlert (yellow windows, one per alert, cascading, at most 40% of the screen height, caution sign blinking for 10 minutes).
+- New: SystemAlertWindow. Changed: AlertWindow, AlertSettingsDialog, SettingsBackup, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u11 (versionCode 102111) - 2026-12-23
+- Changed: the Notification Alerts Settings window has a clear mint border.
+- Changed: AlertSettingsDialog, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u10 (versionCode 102110) - 2026-12-23
+- Changed: the alert settings window is redesigned (title "Notification Alerts Settings", readable text, three groups, 90% x 72% of the screen).
+- Changed: AlertSettingsDialog, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u09 (versionCode 102109) - 2026-12-23
+- Changed: every matching message is its own alert, also several from the same chat.
+- Changed: the title reads NOTIFICATION ALERTS (n) for more than one; the SELECT ALL / NONE caption wraps.
+- Changed: AlertEngine, AlertWindow, AlertPhraseSection, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u08 (versionCode 102108) - 2026-12-23
+- Fixed (to be tested): different chats should stay as separate alerts instead of replacing each other.
+- Changed: the alert window title is NOTIFICATION ALERT. The app log notes each alert's source (no message text).
+- Changed: AlertEngine, AlertWindow, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u07 (versionCode 102107) - 2026-12-23
+- New: Alert on Phrase step 3 - several alerts in a list, tap to open, flashing, border glow/pulse, marquee, enter animation, remaining settings.
+- Changed: the found phrase is no longer highlighted by default (gear: "Highlight found phrase"; flashing needs it on).
+- Changed: AlertWindow, AlertEngine, AlertSettingsDialog, SettingsBackup, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u06 (versionCode 102106) - 2026-12-23
+- New: Alert on Phrase step 2 - new matching notifications open an alert window (one alert, a newer one replaces it); the gear opens basic settings.
+- Step 3 still to do: several alerts, tap to open, flashing / pulse / marquee / enter animation, remaining settings.
+- New: AlertEngine, AlertWindow, AlertPrefs, AlertSettingsDialog. Changed: NotificationHistoryService, AlertPhraseSection, SettingsBackup, AndroidManifest.
+- Not compiled / not tested on the phone.
+
+v1.0.21u05 (versionCode 102105) - 2026-12-23
+- Changed: Alert on Phrase - mint green instead of amber; the four buttons are the same size; a real gear icon (ic_alert_gear.xml).
+- Changed: AlertPhraseSection, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u04 (versionCode 102104) - 2026-12-23
+- New: Notification History Tool page, "Alert on Phrase" section (step 1 of 3): switch, phrase box with on/off checkboxes and pencil, ADD, SELECTION MODE, SELECT ALL / NONE, DELETE. Saved, and part of the settings backup.
+- Not there yet: matching, alert window (step 2). The gear only shows a message.
+- New: AlertPhraseSection, AlertPhraseStore. Changed: NotificationHistoryPage, SettingsBackup, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u03 (versionCode 102103) - 2026-12-23
+- Changed: the apps dropdown list of the Notification History Tool page shows up to 7 rows at once (was 5).
+- Changed: NotificationHistoryPage, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u02 (versionCode 102102) - 2026-12-23
+- Changed: the dropdown lists of the Notification History Tool page are 95% opaque (were 90%), and the dropdown lists of all Extra App Settings spinners are 95% opaque too (were fully opaque).
+- Changed: ExtraSettingsPage, NotificationHistoryPage, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21u01 (versionCode 102101) - 2026-12-23
+- Changed: Extra App Settings - the Additional Filterings button is rounded like the dropdown boxes under it (8 dp) and its fill is a slight gradient from their dark blue to a soft purple.
+- Changed: Notification History Tool page - the dropdown lists of the three spinners (Most Recent, apps, pages) are short (5 rows of 40 dp, scrolling inside) with a very thin darker-teal border and a background that is 90% opaque; each list is as wide as its spinner (the apps list keeps its width).
+- New: ShortDropdown.java (the shared short dropdown list used by the Notification History Tool page).
+- Changed: ExtraSettingsPage, NotificationHistoryPage, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.21.0 (versionCode 102100) - 2026-12-22
+- Changed: changelogs moved to the CHANGELOGS folder, one file per version group.
+- Changed: AI_VERSIONING_README.txt (rules for going past u99).
+- Changed: AI_VERSIONING_README.txt says clearly that the changelogs live in .sketchware/changelogs/ (not in the root of the zip). No code changed, so the version was kept.
+- Changed: AndroidManifest (version).
+- Not compiled / not tested on the phone.

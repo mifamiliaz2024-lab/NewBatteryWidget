@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+xmlns:android="http://schemas.android.com/apk/res/android"
+android:id="@+id/widget_removed_root"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:padding="8dp"
+android:background="@drawable/widget_bg">
+<TextView
+android:id="@+id/widget_removed_text"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_gravity="center"
+android:gravity="center"
+android:text="Widget removed from the app. You can delete it from the home screen."
+android:textColor="#FF303244"
+android:textSize="11sp"/>
+</FrameLayout>

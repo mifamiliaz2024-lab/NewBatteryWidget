@@ -1,0 +1,9 @@
+CHANGELOG v1.0.22
+
+v1.0.22u01 (versionCode 102201) - 2027-01-01
+- APP APK UPDATE DETECTED! dialogs: frame and title bar lines are 1 dp (were 2 dp).
+- Not compiled / not tested.
+
+v1.0.22.0 (versionCode 102200) - 2027-01-01
+- Slice use is recorded again even while "Arrange slices by last used" is off.
+- Not compiled / not tested.

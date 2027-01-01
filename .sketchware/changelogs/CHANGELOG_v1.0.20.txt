@@ -1,0 +1,535 @@
+NBW3 CHANGELOG  (newest entry on top; see AI_VERSIONING_README.txt for the rules)
+================================================================================
+
+v1.0.20u99 (versionCode 102099) - 2026-12-22
+- Changed: the checkbox is now called "Temporarily hide FMB & Auto–Rotate Alternative Helper before the screenshot is taken".
+- Fixed: the floating mute button was not restored after a Last Activity screenshot. The overlays are now hidden and restored on the main thread.
+- Fixed: the Expanded Menu is now hidden too while a Last Activity screenshot is taken.
+- Changed: ExtraSettingsPage, ActivityRecorder, FloatingMuteService, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u98 (versionCode 102098) - 2026-12-22
+- New: Last Activity setting "Temporarily hide FMB & Auto–Rotate alternative before screenshot" (default on, above "Delete records or screenshots without confirmation"): before a screenshot the window opacity of the floating mute button (and its ripples), of the alternative Auto-Rotate Helper tile and of the Auto-Rotate Helper overlay is set to 0, 150 ms later the screenshot is taken, then the opacity is set back to 1 (failsafe after 8 s).
+- Changed: ExtraSettings, ExtraSettingsPage, ActivityRecorder, FloatingMuteService, UnsetRotateTile, UnsetRotateOverlay, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u97 (versionCode 102097) - 2026-12-22
+- Changed: the border of the Settings dropdowns is a solid line instead of dashes (same darker teal, still about 0.75 dp).
+- Changed: ExtraSettingsPage, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u96 (versionCode 102096) - 2026-12-22
+- Changed: the dashed border of the Settings dropdowns has the color of the spinner border, 30% darker, and closer dashes (3 dp dash, 1.5 dp gap).
+- Changed: ExtraSettingsPage, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u95 (versionCode 102095) - 2026-12-22
+- Changed: all dropdowns of the Settings page are short lists now (5 rows of 40 dp, scrolling inside), with a very thin dark dashed border. Greyed-out spinners do not open.
+- Changed: ExtraSettingsPage, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u94 (versionCode 102094) - 2026-12-22
+- Test: the dropdown of "Create a record on every app switch" is a short list (5 rows, 40 dp each) that scrolls inside; the other spinners are unchanged.
+- Changed: ExtraSettingsPage, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u93 (versionCode 102093) - 2026-12-21
+- New: in the screenshot viewer a swipe to the left shows the next screenshot and a swipe to the right the previous one (same direction as the arrows; not while zoomed in).
+- Changed: LastActivityViewer, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u92 (versionCode 102092) - 2026-12-21
+- Changed: with "Create a record when inactive for" OFF, the inactive timer and the NOTIFICATION backup records go on with the last time that was not OFF (kept in a hidden setting); only the PAUSE records are skipped.
+- Changed: ExtraSettings, ExtraSettingsPage, ActivityRecorder, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u91 (versionCode 102091) - 2026-12-21
+- New: Last Activity setting "Create a record on every app switch" (OFF, 2 s, 3 s, 5 s, 15 s, 30 s, 1 min, 2 min, 5 min, 10 min, 15 min, 30 min, 60 min, 90 min; default OFF): a record (APP SWITCH) is made when the app has stayed in front that long after a switch. Not for the notification shade / lock screen / keyboard / this app, not for apps unchecked in Additional Filterings, not when the screen is off, not within 5 s of another record, and not again for the app of the previous record within 1 min.
+- New: OFF added to "Create a record when inactive for" and "Create a record when active every", so the app switch records can work alone. With the inactive one OFF there are no NOTIFICATION backup records either.
+- Changed: ExtraSettings, ExtraSettingsPage, ActivityRecorder, LastActivityDb, LastActivityViewer, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u90 (versionCode 102090) - 2026-12-21
+- Changed: the 250 ms tap flash is only in the screenshot viewer now (SAVE TO GALLERY, EXPORT AS FILE, DELETE SCREENSHOT, the previous / next / close icons); the Last Activity window and the limit line links are as in u88.
+- Changed: LastActivityViewer, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u89 (versionCode 102089) - 2026-12-21
+- Changed: buttons and links of the Last Activity window and its screenshot viewer flash amber for 250 ms when tapped (a wash that fades out; the previous / next / close icons turn amber). The limit line links flash one by one.
+- Changed: LastActivityViewer, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u88 (versionCode 102088) - 2026-12-21
+- Changed: screenshot viewer - the circled x is filled with the blue of the previous / next triangles (50% opaque) and DELETE SCREENSHOT is the same blue as the other links.
+- Changed: LastActivityViewer, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u87 (versionCode 102087) - 2026-12-21
+- Changed: after NO (or back) to "Go to the next screenshot?" the question is not asked again, in any later screenshot viewer, until the Last Activity window is closed; a delete then just closes the viewer.
+- Changed: LastActivityViewer, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u86 (versionCode 102086) - 2026-12-21
+- Changed: the circled x of the screenshot viewer has the red fill of DELETE SCREENSHOT (50% opaque).
+- Changed: after a delete the viewer asks whether to go to the next screenshot. YES keeps the viewer open, shows the next one (the older one, else the newer) and does the same after every later delete until the viewer is closed; NO closes it as before. Closes by itself when no screenshot is left.
+- Changed: LastActivityViewer, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u85 (versionCode 102085) - 2026-12-21
+- Changed: the previous / next triangles of the screenshot viewer are the blue of the links (70% opaque) instead of gray.
+- Changed: LastActivityViewer, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u84 (versionCode 102084) - 2026-12-21
+- Changed: screenshot viewer - the circled x is 2.5 times smaller (same touch area) and 20% more transparent; DELETE SCREENSHOT is back on the row with SAVE TO GALLERY and EXPORT AS FILE (smaller text); it deletes the screenshot on show, also after stepping to another record.
+- Changed: LastActivityViewer, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u83 (versionCode 102083) - 2026-12-21
+- Changed: screenshot viewer - DELETE SCREENSHOT and CLOSE links removed; tapping the left / right middle of the picture shows the previous / next screenshot of any app (arrows show for a moment); tapping elsewhere closes; permanent circled x at the top right.
+- Changed: holding Reset on the per-day limit line restarts today's real screenshot count (a tap still only removes the temporary limit).
+- Changed: LastActivityViewer, LastActivityDb, LastActivityFilters, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u82 (versionCode 102082) - 2026-12-21
+- Changed: on the per-day screenshot limit line, tapping Increase / Decrease changes the limit until midnight; holding for 2 seconds changes it permanently. Both show a toast.
+- Changed: Reset now removes the temporary limit and applies the app's per-day number again.
+- Changed: LastActivityFilters, LastActivityViewer, ActivityRecorder, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u81 (versionCode 102081) - 2026-12-21
+- Fix: a Clipboard History import is checked completely (type, version, all sections and required fields) before anything is changed.
+- Fix: the order of the sections in the file no longer matters.
+- Fix: any failed insert cancels the whole import.
+- The result message also counts old versions, new folders and new tags.
+- Changed: ClipboardBackup, ClipboardHistoryPage, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u80 (versionCode 102080) - 2026-12-21
+- Fix: restoring a Notification History backup no longer deletes the current database and pictures before the new ones are in place. They are moved aside and put back on failure, or at the next start if the app was killed halfway.
+- Fix: restore stops if the 'before restore' backup cannot be made, and that backup no longer prunes the copy being restored.
+- The backup is checked (version, quick_check, columns) before use.
+- Changed: NotificationBackups, NotificationHistoryDb, AndroidManifest (version).
+- Not compiled / not tested on the phone.
+
+v1.0.20u79 (versionCode 102079) - 2026-12-20
+- Fix: the Last Activity window, the Additional Filterings window, the VIEW MOST RECENT LOG FILE window and the "Apps to record" popup were not getting the right size when the screen turned. Cause: they listened to the Activity's component callbacks, which are called BEFORE the Activity has its new screen size, so the size was worked out from the old orientation (the height stayed as in the old one). Now a small new class (ScreenTurnWatcher) waits until the Activity's own window has really been laid out at the new size and only then resizes them, so the height (60% / 86% of the screen) and the width follow the new orientation.
+- Changed: LastActivityViewer, AdditionalFiltersDialog, LogViewer, NotificationHistoryPage, AndroidManifest (version). New: ScreenTurnWatcher.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed).
+
+v1.0.20u78 (versionCode 102078) - 2026-12-20
+- Last Activity records: when the per-day screenshot limit of the app was reached for a record (screenshots on, limit above 0), a warning line is added after the screenshot details (or after "Used since the last record" when there is no screenshot): "Per-day Screenshot Limit Reached (3): Reset / Increase / Decrease" (no brackets, on a near-black strip, amber text with light blue underlined links). Reset, Increase and Decrease are underlined links; the whole line shrinks in size until it fits on one line. Only the records where the limit was reached show it.
+- Reset: today's screenshots of that app stop counting, so it can take screenshots again today; the line then reads "Per-day Screenshot Limit Reset (3)". Increase / Decrease change the app's per-day number by 1 (the same number as in Additional Filterings; lowest 1) and the line reads "Increased (4)" / "Decreased (2)". What was tapped is saved with the record. The line is also in the copied text of a record.
+- Database: last_activity.db is version 2 (two new columns on records). The columns are checked every time the database is opened and added when missing, whatever version number the file has (a file with a higher version is kept, not refused), so the list can always be read. Old records have no line.
+- New record reason NOTIFICATION (cyan label): a backup of the Last Activity line of the notification. When the phone was not in use for the "inactive" time (default 3 minutes) and the person uses it again, the time the notification line showed is saved as a record just before it is replaced by the new time (so the record has the OLD last-activity time and the app of that last touch). It also works for unlock after a pause. It does not follow the Additional Filterings: any app (also an unchecked one), no screenshot, no per-day limit line. The same time is not saved twice. ACTIVE, PAUSE and SCREEN OFF work as before.
+- The Last Activity window, the Additional Filterings window and the VIEW MOST RECENT LOG FILE window now get their size again when the screen turns (portrait / landscape) while they are open (before they kept the size they had when opened). The Additional Filterings table is laid out again for the new width. The list of the "Apps to record" popup of the notification history gets half of the new screen height.
+- Additional Filterings: the EXIT button is now CLOSE, in bluish colours, and the title bar reads "Additional Filterings...".
+- Changed: LastActivityDb, LastActivityFilters, ActivityRecorder (also the NOTIFICATION record), LastActivityViewer, AdditionalFiltersDialog, LogViewer, NotificationHistoryPage, AndroidManifest (version).
+- Not compiled / not tested on the phone (a brace and parenthesis check passed).
+
+v1.0.20u73 (versionCode 102073) - 2026-12-20
+- Additional Filterings: the default of the "Per day" box is now 3 (was -1). An app nobody set anything for may get at most 3 screenshots a day (its records are still written). -1 still means unlimited and 0 none; they are stored when typed, because they are no longer the default. An empty or unreadable box counts as 3 and shows 3 when it loses focus (before: -1).
+- Apps whose filter was saved before keep what they had (an unchecked app that showed -1 still shows -1); every other app now starts at 3.
+- Changed: LastActivityFilters, AdditionalFiltersDialog (texts and comments).
+- Not compiled / not tested on the phone (a brace and parenthesis check passed).
+
+v1.0.20u72 (versionCode 102072) - 2026-12-20
+- Fix: the build stopped with "COLOR_DANGER cannot be resolved to a variable" (2 errors, AdditionalFiltersDialog, the EXIT and DISCARD buttons): the red colour constant was used but not declared in that file. It is declared now (0xFFFF8A80, the same red as the Last Activity window).
+- The new files were checked again for other undeclared constants, leftover calls and missing methods; nothing else was found. Still not compiled here.
+- Changed: AdditionalFiltersDialog only.
+
+v1.0.20u71 (versionCode 102071) - 2026-12-20
+- Additional Filterings: the loading text now shows the number of apps, "Loading App Filters (12/99)..." (the dots still run every 250 ms; the total is known right after the app list is read, before that the text has no numbers).
+- The table no longer scrolls sideways as a whole. The checkbox and Per day columns are always in view; only the App (package) column scrolls sideways (all its rows together, the long text is not cut). It is narrower: it takes the width that is left.
+- Borders: one line around the whole table, lines between the three columns and under the header.
+- New APPLY and EXIT buttons under the table. Changes are now kept in the window until APPLY is pressed (APPLY saves them and the window stays open; it is dimmed while there is nothing to apply). EXIT, the close square and the back button close the window; when something was not applied they first ask: APPLY (saves and closes), DISCARD, CANCEL. A tap outside the window no longer closes it, so a change cannot be lost by accident.
+- Closing with the screen (MainActivity.onDestroy) discards changes that were not applied and also closes the question window.
+- Changed: AdditionalFiltersDialog only.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed).
+
+v1.0.20u70 (versionCode 102070) - 2026-12-20
+- Additional Filterings... button now opens a window (same style as VIEW LAST ACTIVITY: dark panel, cyan border, cyan gradient title bar, but only the red close square at the top right). In portrait it is 60% of the screen high (86% in landscape, like the Last Activity window).
+- Opening: 500 ms after the window is there, a hollow circular progress bar with the percentage in its centre shows, with "Loading App Filters..." under it (the three dots are animated every 250 ms; the dots not shown yet keep their room so the text does not jump). The percentage follows the real loading of the app list. The table comes 500 ms after 100%.
+- The table fills the whole window with three compact columns: a checkbox (on by default), "App name (package.name)" and "Per day" (a box with square corners, default -1). The header stays on top, the rows scroll up and down and the whole table scrolls sideways, so the longest column (the app name) can be read in full.
+- Order: apps that have records come first, the most recently recorded one at the top; then the other apps with a launcher icon, by name.
+- Works with the Last Activity recorder (new file LastActivityFilters.java, stored in its own private file): an unchecked app gets no records and no screenshots while it is in front. Per day = screenshots a day for that app: -1 unlimited, 0 none, N at most N (the record is still written without the picture). The per-day count is made from today's records of that app that have a screenshot. A screenshot is not even taken (no root screencap) when the app is unchecked or has reached its limit.
+- Every checkbox or number change is saved at once. An empty or unreadable per-day box counts as -1 and shows -1 when it loses focus.
+- Records and screenshots that already exist are not touched by the filters.
+- Changed: ExtraSettingsPage, ActivityRecorder, LastActivityDb (recentApps, countShotsSince), MainActivity (closes the window with the screen). New: AdditionalFiltersDialog, LastActivityFilters.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed).
+
+v1.0.20u69 (versionCode 102069) - 2026-12-20
+- Additional Filterings button: it has the corners of the normal buttons again (2 dp radius) instead of the 8 dp of the dropdown boxes; the dark bluish fill, 2 dp cyan border, cyan text, 90 dp x 44 dp size and the ripple are unchanged. Still does nothing.
+- Changed: ExtraSettingsPage.
+- Not compiled / not tested on the phone.
+
+v1.0.20u68 (versionCode 102068) - 2026-12-20
+- Additional Filterings button: it now looks like the dropdown boxes under it: the same dark bluish fill, 2 dp cyan border, rounded corners (8 dp) and cyan text, with a cyan touch ripple. It is exactly 90 dp wide and 44 dp high, like the boxes, and ends at the same right edge (the old 98 dp / -4 dp trick for the normal button margin is gone). It still does nothing.
+- Changed: ExtraSettingsPage.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed).
+
+v1.0.20u67 (versionCode 102067) - 2026-12-20
+- Additional Filterings button: three dots added, so the label is "Additional" over "Filterings..."; its side padding went from 8 dp to 4 dp so the longer line fits in the 90 dp width. It still does nothing.
+- Changed: ExtraSettingsPage.
+- Not compiled / not tested on the phone.
+
+v1.0.20u66 (versionCode 102066) - 2026-12-20
+- Additional Filterings button: its visible width is now the same as the dropdown boxes under it (90 dp) and it ends at the same right edge. The button background has an empty 4 dp margin at each side, so the button itself is 98 dp wide with a -4 dp right margin.
+- Changed: ExtraSettingsPage.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed).
+
+v1.0.20u65 (versionCode 102065) - 2026-12-20
+- Additional Filters button: the label is now "Additional" over "Filterings" (as asked); it still does nothing.
+- Changed: ExtraSettingsPage.
+- Not compiled / not tested on the phone.
+
+v1.0.20u64 (versionCode 102064) - 2026-12-20
+- VIEW LAST ACTIVITY: it was taller than VIEW MOST RECENT LOG FILE next to it, because the new gradient had no empty margin around it like the normal button background (4 dp sides, 6 dp above and below). The gradient now has the same margin, so both buttons are the same height again.
+- Additional Filters: the label is now on two lines ("Additional" over "Filters", shown in capitals like the other buttons) and the button is taller (50 dp, was 34 dp). It still does nothing.
+- Changed: ExtraSettingsPage.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed).
+
+v1.0.20u63 (versionCode 102063) - 2026-12-20
+- Extra App Settings > Last Activity History: a teal "Additional Filters" button now sits beside the "Take a screenshot with the records (needs root)" checkbox; the checkbox takes the room left of the button and its label wraps to more lines when needed. The button does nothing yet.
+- VIEW LAST ACTIVITY (Application Logs card): the button is now a left-to-right gradient from its blue to a light purple (before: flat blue), with a touch ripple; it still dims when there are no records.
+- Changed: ExtraSettingsPage.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed).
+
+v1.0.20u62 (versionCode 102062) - 2026-12-19
+- "Create a record when inactive for": the dropdown now has 5 s, 15 s, 30 s, 1 min, 3 min, 5 min, 10 min, 15 min, 30 min and 1 hr (before: 15 s, 30 s, 1 min, 3 min). Default stays 3 min; the stored range is now 5 s to 3600 s.
+- "Create a record when active every": the dropdown now has 3 min, 5 min, 10 min, 15 min, 20 min, 30 min and 1 hr (15 min and 20 min are new). Default stays 10 min.
+- Number fields with a size unit now show the unit on both numbers of their range, e.g. "10 KB - 3000 KB" and "10 MB - 2000 MB" (before: "10 - 3000 KB"); the message for a wrong number also names the unit. Other fields (days, %, ms) are unchanged.
+- Changed: ExtraSettings, ExtraSettingsPage.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed).
+
+v1.0.20u61 (versionCode 102061) - 2026-12-19
+- "Maximum screenshot filesize": the highest value you can enter is now 3000 KB (3 MB), it was 500 KB. The lowest (10 KB) and the default (50 KB) are unchanged, and a value already saved stays.
+- Changed: ExtraSettings.
+- Not compiled / not tested on the phone.
+
+v1.0.20u60 (versionCode 102060) - 2026-12-19
+- New defaults for the Last Activity History settings (used on a fresh install and by Reset to defaults; a value you already saved is kept): create a record when inactive for 3 min (was 30 s), when active every 10 min (was 5 min), keep records for 14 days (was 7), storage limit 80 MB (was 100), maximum screenshot size 40% (was 50%), maximum screenshot filesize 50 KB (was 60), lowest screenshot quality 40% (was 60), Last Activity window opacity 100% (was 90). Unchanged: screenshot with the records ticked, delete without confirmation unticked.
+- The note under the screenshot settings now says 40% by default instead of the half-size example. The two dropdowns fall back to 3 min and 10 min if a saved value is not in their list.
+- Changed: ExtraSettings, ExtraSettingsPage, ActivityRecorder (a comment).
+- Not compiled / not tested on the phone.
+
+v1.0.20u59 (versionCode 102059) - 2026-12-19
+- When the main screen is destroyed (the app is closed, restarted by APPLY or by Android, or hidden and recreated) the Last Activity window is now closed with it, like the log window already was: MainActivity.onDestroy calls LastActivityViewer.dismiss() (it was missing; the logs of Dec 18 17:52 and Dec 19 01:04 show a window that never logged "Closed" and blocked VIEW LAST ACTIVITY until the process was killed).
+- LastActivityViewer.dismiss() now also closes the small windows on top of the viewer (delete choice and question, items per page, go to page, the full screenshot viewer and its delete question), clears the "already open" marks and stops the viewer timers, so nothing is left behind. The "Closed" line is still logged.
+- The u58 check in open() stays as a second safety net.
+- Changed: LastActivityViewer, MainActivity.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed). To test: open the Last Activity window, press Home, wait or rotate / use APPLY so the screen restarts, then tap VIEW LAST ACTIVITY again.
+
+v1.0.20u58 (versionCode 102058) - 2026-12-18
+- Fix: VIEW LAST ACTIVITY did nothing until the app was terminated and started again. open() ignored the tap whenever the last Last Activity window was still marked as showing; if its screen had been restarted or closed (so it never got its dismiss call) that mark stayed for good. Now the old window only blocks a new one while it is really alive (same screen, screen not finishing, window attached); otherwise it is dropped (one WARN line in the log) and a new one opens.
+- Changed: LastActivityViewer.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed). If it still happens, send the newest log file: the lines around "[LastActivityViewer]" show whether the tap reached open().
+
+v1.0.20u57 (versionCode 102057) - 2026-12-18
+- Extra App Settings > Last Activity History (screenshot box): new setting "Maximum screenshot size" in % of the screen width and height, from 10 to 100, default 50 (what was fixed before: half as wide, half as high). It is above the old one. At 100 the picture is not scaled.
+- The old "Maximum screenshot size" (KB) is now called "Maximum screenshot filesize"; its range (10 - 500 KB) and default (60) are unchanged.
+- The note under the screenshot settings explains both. Used for the next screenshots only; screenshots already saved are not changed.
+- New: setting LA_SHOT_SCALE (la_shot_scale, id 213, COUNT 214).
+- Changed: ActivityRecorder, ExtraSettings, ExtraSettingsPage.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed).
+
+v1.0.20u56 (versionCode 102056) - 2026-12-18
+- Last Activity window: the question after the delete choice ("Delete this record?", "Delete 3 records?", "Delete this screenshot?" ...) now has the same look as the delete choice window: red gradient title bar with the trash icon and a close square, red 2 dp border, rounded corners, the message under it and CANCEL / DELETE buttons at the right (it was the plain grey system dialog). The texts are the same. Both windows are built by one shared routine, so they always match.
+- Not changed: the "Delete this screenshot?" question inside the full screenshot viewer and the DELETE ALL question in Extra App Settings are still the plain ones.
+- Changed: LastActivityViewer.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed).
+
+v1.0.20u55 (versionCode 102055) - 2026-12-18
+- Last Activity delete window: rounded corners are back (window, title bar and the two choices) and the red border is 2 dp thick again (as in u47, but red); the two choices inside no longer have a border of their own.
+- Changed: LastActivityViewer.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed).
+
+v1.0.20u54 (versionCode 102054) - 2026-12-18
+- Last Activity delete window: the border is now thin (1 dp) and reddish instead of the 2 dp cyan one, and the window, its title bar and its two choices have square corners (no rounded corners).
+- Changed: LastActivityViewer.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed).
+
+v1.0.20u53 (versionCode 102053) - 2026-12-18
+- Extra App Settings > Last Activity History: the checkbox is now above the "Last Activity window opacity" field and is called "Delete records or screenshots without confirmation" (before: "Delete records and screenshots without asking for confirmation").
+- Changed: ExtraSettingsPage.
+- Not compiled / not tested on the phone.
+
+v1.0.20u52 (versionCode 102052) - 2026-12-18
+- Extra App Settings: the Last Activity History switch is now on the left and its label on the right of it (before: label left, switch right).
+- Changed: ExtraSettingsPage.
+- Not compiled / not tested on the phone.
+
+v1.0.20u51 (versionCode 102051) - 2026-12-18
+- Screenshot viewer: the picture can be zoomed with two fingers from 100% up to 200%; one finger drags the zoomed picture around (it stays inside the picture). A quick tap still closes the viewer; a pinch or a drag never does. The zoom is clipped by the picture area, so it does not draw over the caption and the links under it.
+- Changed: LastActivityViewer.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed). To test: pinch in and out, drag while zoomed, tap to close.
+
+v1.0.20u50 (versionCode 102050) - 2026-12-18
+- "Last Activity window opacity": the lowest value is now 50% (u49: 30%). Default stays 90, highest 100.
+- Changed: ExtraSettings, LastActivityViewer.
+- Not compiled / not tested on the phone.
+
+v1.0.20u49 (versionCode 102049) - 2026-12-18
+- New setting in Extra App Settings > Last Activity History: "Last Activity window opacity" (%), default 90, from 30 to 100, saved with APPLY. It sets how see-through the Last Activity window (the list of records) is, and the same value is used for the full screenshot viewer. It is read each time a window opens, so a change shows the next time the window is opened.
+- Screenshot viewer: a tap on the picture now closes it (the CLOSE link still works).
+- New: setting LA_OPACITY (la_opacity, id 212, COUNT 213).
+- Changed: LastActivityViewer, ExtraSettings, ExtraSettingsPage.
+- Not compiled / not tested on the phone (a brace and parenthesis check passed).
+
+v1.0.20u48 (versionCode 102048) - 2026-12-18
+- Last Activity delete window: the title bar is now a reddish gradient (dark red to bright red, left to right) instead of cyan; the close square got a dark see-through fill so it still shows on the red bar.
+- Changed: LastActivityViewer.
+- Not compiled / not tested on the phone.
+
+v1.0.20u47 (versionCode 102047) - 2026-12-18
+- Last Activity window, delete square: the plain list is now a small window with the same cyan title bar ("Delete 1 selected", trash icon, red close square) and two choices with icons: "Delete the record and the screenshot" shows two icons (record + screenshot), "Delete only the screenshot" shows the screenshot icon; each has a small hint line under it. Tap outside, the red square or Back to cancel.
+- New checkbox in Extra App Settings > Last Activity History: "Delete records and screenshots without asking for confirmation" (default OFF, so the question after the two choices is still asked). When it is ticked the delete is done at once. It is saved with APPLY like the other boxes under the switch. (Put with Last Activity History, not with Clipboard History, because that is where this delete belongs.)
+- New: setting LA_SKIP_DELETE_CONFIRM (la_skip_delete_confirm, id 211, COUNT 212), icons ic_la_record and ic_la_screenshot.
+- Changed: LastActivityViewer, ExtraSettings, ExtraSettingsPage.
+- Not compiled / not tested on the phone (a brace and parenthesis check of the three files passed).
+
+v1.0.20u46 (versionCode 102046) - 2026-12-18
+- Extra App Settings: the switch label and its toasts now read "Last Activity History" (capital H) instead of "Last Activity history".
+- Changed: ExtraSettingsPage.
+- Not compiled / not tested on the phone.
+
+v1.0.20u45 (versionCode 102045) - 2026-12-18
+- Extra App Settings > Last Activity history: the checkbox is now a real switch (the same look as the switches of the Clipboard History page), label on the left, switch on the right. It works at once, without APPLY: turning it on or off saves only this one setting, starts or stops the recording right away and opens or closes the box of settings under it with the same animation. A toast says that it is on or off (and warns when the Touch & App Detector is not turned on in Accessibility).
+- Nothing else changed: the other boxes under it (screenshot, inactive / active time, keep days, storage limit, screenshot size and quality) still wait for APPLY. Other changes that are waiting for APPLY stay waiting, and APPLY does not count the switch as a pending change.
+- RESET TO DEFAULTS still only changes the page; it shows the switch off, and the recording stops when APPLY is pressed after it.
+- Changed: ExtraSettingsPage.
+- Not compiled / not tested on the phone (a syntax check passed; the Android classes could not be resolved here).
+
+v1.0.20u44 (versionCode 102044) - 2026-12-17
+- Clipboard History list: the character count in the line under each entry now reads "Chars" instead of "Characters" (e.g. "2050 Chars  -  2.1KB"; "1 Char" for a single character).
+- Changed: ClipboardHistoryPage.
+- Not compiled / not tested on the phone.
+
+v1.0.20u43 (versionCode 102043) - 2026-12-17
+- Clipboard History settings: "Longest text to keep (characters)" now accepts up to 1,048,576 (u42: 3,145,728), matching the roughly 1 MB Android lets one app hand to another. Default 50,000 and lowest value 100 are unchanged.
+- Clipboard History list: the line under each entry now ends with the number of characters and the size of the text, e.g. "Dec 17, 2026 15:49  -  Default  -  2050 Characters  -  2.1KB". They come right after the folder (or after the date when the folder is not shown), before tags and "edited". The size is the stored size of the text (UTF-8) in B, KB or MB (new ClipboardDb.Clip.bytes, read by the list query).
+- Changed: ClipboardHistoryPage, ClipboardDb.
+- Not compiled / not tested on the phone (a brace check passed).
+
+v1.0.20u42 (versionCode 102042) - 2026-12-17
+- Clipboard History settings: "Longest text to keep (characters)" now accepts up to 3,145,728 characters (3 MB with one byte per character; u41: 1,500,000). Default 50,000 and lowest value 100 are unchanged.
+- Needed for that: a row with a text over about 2 MB does not fit the window of a database cursor (Android throws "Row too big to fit into CursorWindow"), which would have broken opening, editing, copying, restoring a version and exporting such an entry. The full text of an entry or a version is now read in pieces of 300,000 characters (new ClipboardDb.readText). Used by getClip (so also copy, edit, share, bulk copy), versionsOf, restoreVersion and the export in ClipboardBackup. The list still loads only the first 700 characters of each entry.
+- Android itself limits what one app can copy to another to about 1 MB, so very large copies may never reach the app whatever the limit is. Characters are not bytes: with accents, Arabic or emoji a text takes 2 to 4 bytes per character.
+- Changed: ClipboardHistoryPage, ClipboardDb, ClipboardBackup.
+- Not compiled / not tested on the phone (a syntax check of the three files passed; the Android classes could not be resolved here).
+
+v1.0.20u41 (versionCode 102041) - 2026-12-17
+- Clipboard History settings: "Longest text to keep (characters)" now accepts up to 1,500,000 (before: 500,000, so a typed 512000 was quietly cut to 500000). The default stays 50,000 and the lowest value stays 100. Longer copies are still cut at that length, not skipped.
+- Changed: ClipboardHistoryPage.
+- Not compiled / not tested on the phone.
+
+v1.0.20u40 (versionCode 102040) - 2026-12-17
+- Compile check of the u36 - u39 code. Fixed: ClipboardHistoryPage registered the "overlay closed" receiver with Context.RECEIVER_NOT_EXPORTED, a constant that the project's Android library may not have (the rest of the app uses the number 4 for it, with a comment). It uses 4 now, like PhoneUseMonitor does.
+- Checked and found fine: every project class and member the new code uses exists (ClipboardOverlayService.ACTION_CLOSED / notifyClosed, LastActivityDb.pageAt / byIds / allIds / countShots / deleteRecords / deleteShots / COLUMNS / read, the drawables ic_la_select_all, ic_la_select_none, ic_la_copy, ic_la_close and ic_clip_trash), no method or import is defined twice, no leftovers of the removed IPP squares or the old buttons, and the other calls need Android 5 or older only.
+- Not compiled / not tested on the phone (the Android classes are not available here, so the compiler could only check the project's own code and the syntax).
+
+v1.0.20u39 (versionCode 102039) - 2026-12-17
+- Clipboard History page: the "Show Clipboard Overlay" switch now turns OFF at once when the overlay is closed with its x box while the page is showing. Before, the overlay window never took the focus away from the app, so the page was not told and the switch stayed ON until the page was opened again. The overlay now sends a broadcast inside the app when it turns itself off (the x box, or when Display over other apps was taken away) and the page listens to it while it is open (registered in onOpen / onResume, removed in onClose; on Android 13 and newer as a not-exported receiver).
+- Changed: ClipboardOverlayService (ACTION_CLOSED, notifyClosed), ClipboardHistoryPage.
+- Not compiled / not tested on the phone (a syntax check passed; the Android classes could not be resolved here).
+
+v1.0.20u38 (versionCode 102038) - 2026-12-16
+- VIEW LAST ACTIVITY title bar fits its text. Before, a long title ("Last Activity (12345 Records)") was cut off with "..." at the end, so the number of records was the part that got lost. Now the text shrinks from 12.5 sp down to 7 sp to stay on one line; when even 7 sp is too wide it wraps (at a readable 10 sp, up to three lines) and the bar grows with it (at least its usual height, never more than three lines of text). It is worked out again when the text changes (a selection, deleted records) and when the room changes (turning the phone).
+- Numbers in the title have thousands separators: "Last Activity (12,345 Records)" and "1,234 selected of 12,345 Records".
+- Changed: LastActivityViewer.
+- Not compiled / not tested on the phone (a syntax check passed; the Android classes could not be resolved here).
+
+v1.0.20u37 (versionCode 102037) - 2026-12-16
+- VIEW LAST ACTIVITY page bar: the whole IPP part (the label and the six number squares) is now one square button with the caption "Items Per Page", like the Prev and Next squares. A tap underlines the caption for 1250 ms and opens an "Items per page" box with 5, 10, 15, 25, 50 and 100 to choose from (the current one is marked; a choice applies at once, is remembered, and keeps the first card that shows in view). It works the same way as a tap on "Page 1 of 10".
+- Prev and Next are wider now: they share all the room that is left in the bar. The bar reads: [Items Per Page] | Page 1 of 10 | [« Prev] [Next »].
+- Changed: LastActivityViewer.
+- Not compiled / not tested on the phone (a syntax check passed; the Android classes could not be resolved here).
+
+v1.0.20u36 (versionCode 102036) - 2026-12-16
+- VIEW LAST ACTIVITY has a new design. Title bar: compact, with a cyan gradient, "Last Activity (55 Records)" and small squares with icons: SELECT ALL, SELECT NONE, COPY, DELETE and a red X (close) at the top right, like a desktop window. The old SELECT / CLOSE buttons and the button bar at the bottom are gone, their jobs are in the title bar. While records are selected the title reads "3 selected of 55 Records". SELECT ALL selects every record on every page; SELECT NONE clears the selection and leaves selection mode; COPY and DELETE are dimmed until something is selected (a long press on a card still starts a selection, a tap on a card selects or clears it, the back button leaves the selection).
+- DELETE (the trash square) first asks what to delete: the records with their screenshots, or only the screenshots; the question with the numbers follows as before. The X closes the dialog.
+- LOAD MORE is replaced by pages: 5 cards per page by default. A page bar as high as the title bar shows at the bottom for 3 seconds while the list is scrolled or dragged (also when the page is too short to scroll) and when the dialog opens; touching it keeps it for 3 more seconds. It has: IPP 5 10 15 25 50 100 (each in its own square, the current one with a very thin dotted border; the choice is remembered), Page 1 of 10 (the current page cyan, the number of pages amber; a tap underlines it for 1250 ms and asks for a page to go to), and the squares Prev and Next (dimmed on the first and last page). Changing the items per page keeps the first card that shows in view. The selection stays when you change the page. After deleting records the page is read again so the next records move up.
+- The bar scrolls sideways on a very narrow screen.
+- New icons: ic_la_select_all, ic_la_select_none, ic_la_copy, ic_la_close (the trash is ic_clip_trash). LastActivityDb: new pageAt(offset,limit). Changed: LastActivityViewer.
+- Not compiled / not tested on the phone (a syntax check of the two Java files passed; the Android classes could not be resolved here).
+
+v1.0.20u35 (versionCode 102035) - 2026-12-16
+- Last Activity history: the "N Records (size)" box and the DELETE ALL button now have exactly the same height (26 dp each). Before, the box was 36 dp but the button drew shorter because its standard background has top and bottom insets. The button is now a plain filled box in the same red with no insets, and the box text is 10 sp.
+- Changed: ExtraSettingsPage.
+- Not compiled / not tested on the phone (a brace check passed).
+
+v1.0.20u34 (versionCode 102034) - 2026-12-16
+- Extra App Settings > Last Activity history: the DELETE ALL ACTIVITY RECORDS button is shorter (now DELETE ALL, 110 dp wide; its confirmation still says "Delete all activity records?"). In front of it, on the same row and at the same height (36 dp), is a new hollow box (no fill, border and text in the same red as the button) with a caption like "10 Records (999 MB)".
+- The caption counts the records and adds up the size of last_activity.db (with its journal / wal files) and every saved screenshot. It is worked out when the settings page opens and again each time records are added, pruned or deleted while the page is open (new LastActivityDb change listener; storageBytes(); records and screenshots deleted from VIEW LAST ACTIVITY update it too). Sizes show as B, KB, MB or GB.
+- Clipboard History: the per-entry long-press menu (Pastes and Search tabs) has a new last item "Delete permanently". Unlike the one in the Trash menu it asks first ("Delete permanently?"), then deletes the entry with its edit history, without going through the Trash.
+- Changed: ExtraSettingsPage, LastActivityDb, ClipboardHistoryPage.
+- Not compiled / not tested on the phone (a brace check passed; the Android classes could not be resolved here).
+
+v1.0.20u33 (versionCode 102033) - 2026-12-16
+- VIEW LAST ACTIVITY can copy the text of records. While selecting (SELECT, or a long press on a card) the bottom bar has a new COPY TEXT button above the two delete buttons: it puts the text of every selected record on the clipboard, newest first, a blank line between records. One record = long press + COPY TEXT; everything = SELECT, ALL, COPY TEXT (records that are not loaded in the list yet are copied too).
+- The copied text is what the card shows, as plain text: "Activity Record #12 (PAUSE)", the date and time, the foreground app with [Foreground], the other apps (with [Visible]), "Used since the last record: ...", and the screenshot line with its time, size in pixels and KB (the picture itself is not copied). A toast says how many records were copied; a very big selection that the clipboard refuses says so.
+- LastActivityDb: new byIds(ids). Changed: LastActivityViewer.
+- Not compiled / not tested on the phone (a syntax check of the two files passed; the Android classes could not be resolved here).
+
+v1.0.20u32 (versionCode 102032) - 2026-12-16
+- VIEW LAST ACTIVITY can select and delete. SELECT in the header (or a long press on a card) shows a box on every card; a tap on a card or its picture selects or clears it. ALL selects every record, also the ones not loaded in the list yet (it turns into NONE once everything is selected); the title counts "3 selected of 42". DONE or the back button leaves the selection; a tap outside the dialog does not close it while selecting.
+- The bar at the bottom while selecting: DELETE SCREENSHOTS (only the pictures and their files go, the records stay and show no screenshot) and DELETE RECORDS (the records with their pictures). Both ask first, say how many records / screenshots they will delete, and say so when everything is selected ("Delete ALL records?"). DELETE SCREENSHOTS tells you when none of the selected records has a screenshot. Select all + DELETE RECORDS empties the history.
+- The big picture of a screenshot has a new link DELETE SCREENSHOT (asks first); the card of that record then shows no screenshot. The links are in two rows now.
+- The list keeps its place after deleting: deleted cards just disappear, the title count and the "No records yet." text follow, and LOAD MORE keeps working. The VIEW LAST ACTIVITY button greys out by itself when the last record is gone.
+- LastActivityDb: new allIds(), countShots(ids), deleteRecords(ids), deleteShots(ids) (the ids go in groups of 300 so a big selection is fine). Changed: LastActivityViewer (rebuilt around one Session object that holds the cards, the selection and the buttons).
+- Not compiled / not tested on the phone (a syntax check of the two files passed; the Android classes could not be resolved here).
+
+v1.0.20u31 (versionCode 102031) - 2026-12-16
+- New feature: Last Activity history (default off). Extra App Settings > Application Logs, after "Uptime save interval": a divider and the checkbox "Last Activity history". Ticking it opens its other settings with an expand animation (unticking closes them the same way): Take a screenshot (default on), Create a record when inactive for (15 s / 30 s / 1 min / 3 min, default 30 s), Create a record when active every (3 min / 5 min / 10 min / 30 min / 1 hr, default 5 min), Keep records for (days, default 7), Storage limit for screenshots (MB, default 100), Maximum screenshot size (KB, default 60), Lowest screenshot quality (%, default 60) and DELETE ALL ACTIVITY RECORDS. New setting ids LA_ENABLED 203 to LA_SHOT_MIN_QUALITY 210 (count 211).
+- How records are made (ActivityRecorder): touches and app switches from the Touch & App Detector are only kept in memory. A record is written (1) when you stop touching the phone for the "inactive" time and there was activity since the previous record (it gets the time of the last touch), (2) every "active" time while you keep using the phone without a pause, (3) when the screen turns off and there was activity since the previous record. An idle phone writes nothing.
+- Each record has: the date and time (the format of the first line of the notification), the app in front, the other apps you can switch to (root: dumpsys activity recents, with [Visible] for tasks on the screen; without root: the apps used since the previous record) and the time each app was in front since the previous record.
+- Screenshots (root only, through the same RootSession as the Auto-Rotate Helper, which is opened when it is not open): a candidate shot about 2.5 s after the touches settle, at most one per minute, never with the screen off or locked; the next record takes it along. screencap PNG -> half width and half height -> WEBP at 95%, then 90, 85 ... down by 5 while it is not smaller than the maximum size in bytes, never below the lowest quality (then that version is kept); no second resize. The PNG is never changed and is deleted. Without root the records are still made from what Accessibility knows. If root does not answer, root is not asked again for 10 minutes.
+- Storage: new database last_activity.db (Clipboard History style, record number = autoincrement id) and WEBP files in the app's private folder (files/last_activity). Records older than the days setting are deleted (with their screenshots); over the storage limit the oldest screenshots are deleted first (the records stay).
+- New button VIEW LAST ACTIVITY next to VIEW MOST RECENT LOG FILE (both a little smaller so they fit side by side); it is greyed out while there is no record. It opens a dialog with the same look as the log viewer: one card per record (Activity Record #n, date, app / package [Foreground], other apps, Screenshot (Time taken ...), dimensions / size in KB with 1 decimal), 20 records at a time with LOAD MORE, thumbnails loaded one by one. Tap a thumbnail for the whole screenshot with SAVE TO GALLERY (Pictures/NBW3 Last Activity) and EXPORT AS FILE (save-as dialog, routed through MainActivity.onActivityResult, request code 4220).
+- New files: ActivityRecorder.java, LastActivityDb.java, LastActivityViewer.java. Changed: ExtraSettings, ExtraSettingsPage, TouchAppDetectService (3 calls to the recorder), RootSession (new exec overload that returns the command's output), MainActivity (export result), touch_app_detect_service_description (mentions the history).
+- To test: turn the feature on, press APPLY, use the phone, pause 30 s and open VIEW LAST ACTIVITY. The Touch & App Detector must be on in Accessibility (a toast says so when it is not). Check the root app list on your phone (the format of dumpsys was tested in Termux on this phone, not in the app). Not compiled / not tested on the phone.
+- Known limits: screenshots stay in the app's private folder but are not locked with a PIN (as agreed); screenshots may show passwords or codes, and apps that block screenshots can come out black.
+
+v1.0.20u30 (versionCode 102030) - 2026-12-15
+- Clipboard History bottom bar: the "Page 1 of 10" box is a fixed 40% of the bar (u29: 35%). Same rule as before: when its text needs more than that, the text and the << | >> icons shrink together (down to half size). The Trash / Pastes / Search box takes all the rest after the 4 dp gap (about 60%).
+- Not compiled / not tested on the phone.
+
+v1.0.20u29 (versionCode 102029) - 2026-12-15
+- Clipboard History bottom bar: the "Page 1 of 10" box is now a fixed 35% of the bar (before: its text plus 20%, at most 40%). When its text needs more than that, the text and the << | >> icons shrink together (down to half size) until they fit. The Trash / Pastes / Search box takes all the rest after the small 4 dp gap (about 65%).
+- Not compiled / not tested on the phone.
+
+v1.0.20u28 (versionCode 102028) - 2026-12-15
+- Clipboard History bottom bar: the "Page 1 of 10" box is now 20% wider than its text needs (it was 10%). The rest of the rule is unchanged: only when that still fits in 40% of the bar, otherwise exactly the width the text needs, and if even that is more than 40% the text and the icons shrink to fit. The Trash / Pastes / Search box still takes all the remaining space.
+- Not compiled / not tested on the phone.
+
+v1.0.20u27 (versionCode 102027) - 2026-12-15
+- Clipboard History "Page 1 of 10" box: the "<<<" and ">>>" text is replaced by drawn double-chevron icons (new drawables ic_page_prev.xml and ic_page_next.xml, 26 dp, a little larger than the text was). They are still under the "Page 1 of 10" line, on one row with the "|" between them, and they still grey out at the first and last page.
+- Colors: the icons and the current page number have the green of the round add button (the number was cyan), the total number of pages is cyan (it was amber).
+- When the box is too narrow the icons get smaller together with the text, as the text did before.
+- Not compiled / not tested on the phone.
+
+v1.0.20u26 (versionCode 102026) - 2026-12-15
+- Clipboard History: the default opacity of the two bottom bars ("Page 1 of 10" and Trash / Pastes / Search) is now 90 % (it was 70 %). The round add button stays at 70 %. A value that was already saved in the Settings dialog is kept: change it there once to get 90 %.
+- Not compiled / not tested on the phone.
+
+v1.0.20u25 (versionCode 102025) - 2026-12-15
+- Clipboard History: the "Page 1 of 10" bar and the Trash / Pastes / Search bar now float over the bottom of the list, so the entries scroll under them and show through. Before, they sat below the list on the plain page color, so their opacity setting (u24) had nothing to show through. The list has more room at its end so the last entry can scroll above the bars, and the round add button moved up above them.
+- The bars are still hidden while entries are selected (the action bar takes their place).
+- Not compiled / not tested on the phone.
+
+v1.0.20u24 (versionCode 102024) - 2026-12-15
+- Clipboard History: three new opacity settings (Settings dialog, Appearance, 10 - 100 %, all 70 % by default): the round green add (pencil) button, the "Page 1 of 10" bar and the Trash / Pastes / Search navigation bar. Each is an overall opacity: the box and what is in it get see-through together. They apply as soon as the settings are saved.
+- Not compiled / not tested on the phone.
+
+v1.0.20u23 (versionCode 102023) - 2026-12-15
+- FMB "Button label style" (Calligraphy / Italics): the label is now turned into small letters first (EM -> em, MDS -> mds, OA -> oa) and then styled, so labels made of capitals are styled too. This replaces the capital-letter mapping of u22. Digits and signs stay; the MDS label is styled too; the volume text of the volume slices (V66%) is still not styled.
+- Not compiled / not tested on the phone.
+
+v1.0.20u22 (versionCode 102022) - 2026-12-15
+- FMB "Button label style" (Calligraphy / Italics) now also styles capital letters. Before, only small letters a to z changed, so labels like EM, MDS and OA (all capitals) never looked different. The letters A to Z, a to z are styled; digits and signs stay. The MDS label is styled too (it skipped the styling before). The volume text of the volume slices (V66%) is still not styled.
+- Not compiled / not tested on the phone.
+
+v1.0.20u21 (versionCode 102021) - 2026-12-15
+- Clipboard History bottom bar: the "Page 1 of 10" box gets its 10% extra width only when the result still fits in 40% of the bar. If not, it gets exactly the width its text needs; if even that is more than 40%, the text and the << | >> buttons shrink to fit. The Trash / Pastes / Search box still takes all the remaining space (never less than 60%).
+- Not compiled / not tested on the phone.
+
+v1.0.20u20 (versionCode 102020) - 2026-12-15
+- Clipboard History bottom bar: the Trash / Pastes / Search box now takes all the space that is left, so it is never less than 60% and there is no empty gap. The "Page 1 of 10" box is 10% wider than its text needs (no minimum, still at most 40%); if that does not fit in 40%, the text and the << | >> buttons shrink to fit.
+- Not compiled / not tested on the phone.
+
+v1.0.20u19 (versionCode 102019) - 2026-12-15
+- Clipboard History bottom bar: the Trash / Pastes / Search box is exactly 60% of the bar; the "Page 1 of 10" box is as wide as its text needs, with no minimum and at most 40% (4 dp less, so the boxes never touch). If the text would need more, the text and the << | >> buttons become smaller (down to half size) so they fit on one line. The space left over is a margin on the tabs box, not an extra view (the extra view caused the oversized bar in u16). The bar has a minimum height of 54 dp and its layout code is wrapped in a try/catch that logs instead of crashing.
+- Not compiled / not tested on the phone.
+
+v1.0.20u18 (versionCode 102018) - 2026-12-15
+- Clipboard History bottom bar: back to the u14 version, on top of u13 (the width code of u15, u16 and u17 is removed). The "Page 1 of 10" box is narrower than the Trash / Pastes / Search box (weights 0.85 and 1.15, about 42% / 58%) with a minimum width of 116 dp for the page text and the << | >> buttons. Nothing else changed.
+- Not compiled / not tested on the phone.
+
+v1.0.20u17 (versionCode 102017) - 2026-12-15
+- Fix: the Clipboard History bottom bar (u16) grew to fill the whole page and pushed everything else out. The empty gap between the two boxes was a plain view that took all the height it was offered; it is now 1 px high, so the bar is only as tall as its content again.
+- Not compiled / not tested on the phone.
+
+v1.0.20u16 (versionCode 102016) - 2026-12-15
+- Clipboard History bottom bar: the "Page 1 of 10" box is a hard 25% to 40% of the bar and the Trash / Pastes / Search box is always 60%. When the page text would need more than 40%, the text and the << | >> buttons become smaller (down to half size) until they fit on one line; they no longer make the box wider. This replaces the u15 rule.
+- Not compiled / not tested on the phone.
+
+v1.0.20u15 (versionCode 102015) - 2026-12-15
+- Clipboard History bottom bar: the "Page 1 of 10" text is on one line only, and its box is always as wide as the text needs (never narrower than 25% of the bar). On a very narrow screen where the text would need more than 40%, the box grows and the Trash / Pastes / Search box gives up the missing width (it is 60% in every normal case).
+- Not compiled / not tested on the phone.
+
+v1.0.20u14 (versionCode 102014) - 2026-12-15
+- Clipboard History bottom bar: the Trash / Pastes / Search rectangle is always 60% of the bar; the "Page 1 of 10" rectangle is as wide as its text needs but kept between 25% and 40%. Any space left over sits between the two rectangles.
+- Not compiled / not tested on the phone.
+
+v1.0.20u13 (versionCode 102013) - 2026-12-15
+- Clipboard History list is paginated: 5 entries per page by default. Settings > Appearance > "Entries per page (1 - 100)" changes it (new pref page_size). A different tab, folder, filter, search text, sort or page size starts at page 1; changes to the same list (copy, pin, delete...) keep the page.
+- New bottom bar: two separate rectangles with a small gap. Left: "Page 1 of 10" (current page cyan, number of pages amber) with << | >> under it (greyed out at the first and last page). Right: Trash, Pastes and Search as icons only (the text labels are gone).
+- Touching "Page 1 of 10" underlines it for half a second and opens a "Go to page" box (the 1 and the last page number in different colors); GO or the keyboard's go key opens that page, a wrong number keeps the box open.
+- The selection bar's SELECT ALL is now SELECT PAGE: it selects or clears the entries of the page that shows. The bottom bar (and so the page buttons) is hidden while entries are selected.
+- Not compiled / not tested on the phone.
+
+v1.0.20u12 (versionCode 102012) - 2026-12-15
+- FMB settings: the checkbox is now called "Skip the Button label" (capital B, like the Button label checkbox next to it).
+- Not compiled / not tested on the phone.
+
+v1.0.20u11 (versionCode 102011) - 2026-12-15
+- Fix: build error in resource/values/arrays.xml line 15 (unescaped apostrophe and quotes in the Touch & App Detector description added in u09). The sentence is reworded without apostrophe or quotes.
+- Not compiled / not tested on the phone.
+
+v1.0.20u10 (versionCode 102010) - 2026-12-15
+- FMB settings: new checkbox "Skip the button label", side by side with "Button label". While it is on, the floating button shows no text at all (no FMB, no EM, no initials, no "..." and no MDS); only the volume level (V66%) still shows for a moment after a Volume Up or Volume Down. The Button label checkbox, its box and its note are greyed out while it is on. Default off. New setting id FMB_NO_LABEL (201, count 202).
+- FMB settings: the long note under "Show a message when Next or Previous Action changes the Tap action" is replaced by a divider.
+- Fix: the new "Peek once when a volume button is pressed" checkbox (u09) was not part of the card's APPLY / RESET lists, so it was not saved. It is now.
+- Not compiled / not tested on the phone.
+
+v1.0.20u09 (versionCode 102009) - 2026-12-15
+- FMB Invisible State: new checkbox "Peek once when a volume button is pressed (needs the Touch & App Detector)", right after "Remind me by peeking every now and then". Default off. New setting id FMB_INV_PEEK_VOLUME (200, count 201).
+- The Touch & App Detector now also sees the volume buttons (key filtering in touch_app_detect_service.xml, onKeyEvent). While the checkbox is on, the first press of volume up or down makes the hidden button peek once (fade in, Preview time, fade out). Held buttons and releases are ignored, and the keys are never swallowed, so the volume works as before.
+- No new peek starts while a peek, a touch preview or the flashes after it are still going, or while the Expanded Menu is open, so presses do not pile up. The "Peek every" reminder starts again after the peek has faded out.
+- The service description in the Accessibility settings mentions the volume buttons.
+- After installing, the Touch & App Detector may need to be switched off and on again in Accessibility settings, so Android asks for the key permission. Not compiled / not tested on the phone.
+
+v1.0.20u08 (versionCode 102008) - 2026-12-15
+- Extra App Settings: removed the two dividers inside the "Check if App has been Modified on StartUp" settings (between the checkbox and the INITIATE NORMAL / ROOT METHOD buttons, and between the buttons and the delay settings), since they all belong to the one feature.
+- Not compiled / not tested on the phone.
+
+v1.0.20u07 (versionCode 102007) - 2026-12-15
+- Removed the old start-up nag of the Auto-Rotate Helper (the permissions dialog that opened about 0.25 seconds after the start, up to 3 times after each new build, when Usage Access or Touch & App Detector (Accessibility) was denied). The start-up reminder (5 seconds after the start, with its own checkbox and its once-or-twice-a-day limits) already checks those two permissions when the Auto-Rotate Helper is on, so the same permissions no longer get two dialogs.
+- Not compiled / not tested on the phone.
+
+v1.0.20u06 (versionCode 102006) - 2026-12-15
+- Start-up permission reminder: the first run of a day shows the permissions one by one (no root) dialog; the second run of that day asks su and, if it is granted, shows the root dialog instead (the APK did not change, so it is not counted as a modification). If su is not available the permissions dialog is shown as before.
+- Extra App Settings: new checkbox "Check for Denied Permissions on StartUp (a few times a week)" before "Check if App has been Modified on StartUp". Default on; off = the reminder never runs. New setting id PERM_REMINDER_ENABLED (199, count 200).
+- Not compiled / not tested on the phone.
+
+v1.0.20u05 (versionCode 102005) - 2026-12-15
+- New start-up permission reminder: 5 seconds after the app starts (it waits while the APK check or another dialog is busy), a check looks for permissions that are denied while the feature that needs them is on. If one is, the permissions dialog (the one without root) opens with only those permissions.
+- Features and permissions checked: notification, widget or time service on = App Notifications + Battery whitelist; time announcer = Exact Alarm Permissions; floating button or Clipboard overlay on = Display over other apps; Auto-Rotate Helper on = Usage Access + Touch & App Detector (Accessibility) + Write Settings (not when the root orientation method is on).
+- Limits (constants REMIND_RUNS_PER_DAY and REMIND_DAYS_PER_WEEK in MainActivity): the check runs at most 2 times a day, on at most 2 different days in any 7 days. A run that finds nothing missing still counts.
+- Not compiled / not tested on the phone.
+
+v1.0.20u04 (versionCode 102004) - 2026-12-14
+- APP APK UPDATE DETECTED! dialogs: the [ x ] close box has the same dotted border as the dialog itself (instead of the plain cyan one) and a green x; still hollow.
+- Removed the "run in the background" (battery optimization) prompt that opened by itself when the app started and when it came back to the front. The APP APK UPDATE DETECTED! dialog deals with it: root method = battery whitelist step, permissions one by one = "Battery whitelist" step. The manual buttons (Auto-Rotate Helper page, Clipboard History permissions) still open it on request.
+- Not compiled / not tested on the phone.
+
+v1.0.20u03 (versionCode 102003) - 2026-12-14
+- Clipboard History > Folders: new "Edited" category after Favorites. It lists every entry whose text was edited, whatever its folder; "Show all" returns to the full list.
+- APP APK UPDATE DETECTED! dialogs (root method and permissions one by one): the scrollable status box is about 10% shorter.
+- The [ x ] close box is hollow now: no fill, bluish cyan border and x in the same color.
+- The status box starts with: Previous Version (red value), New Version (bluish cyan value) and Status (Upgrade green; Update or Downgrade red), then a "//////" line, then the statuses.
+- Every status ends with a full stop (e.g. "App Notifications: OK."); only the word OK / FAILED / NOT GRANTED is colored, the full stop keeps the normal text color.
+- Root method dialog: double tap on the status box cancels the auto-close countdown (also while the setup is still running); the dialog then stays until it is closed with the [ x ] box. The permissions dialog has no timer.
+- Status rule: Upgrade = higher version code than the last saved one, Downgrade = lower, Update = same version again or no earlier version saved.
+- Not compiled / not tested on the phone.
+
+v1.0.20u02 (versionCode 102002) - 2026-12-14
+- Clipboard History > Edit entry > Previous versions: new dialog. Smaller type (heading, dates and text), one block per saved version with dividers between them.
+- Each version has square RESTORE and DELETE buttons (border and text in the same color). Both act at once, with no confirmation; RESTORE puts the text in the editor and closes the dialog, DELETE removes that version from the list.
+- Tap the text of a version to show all of it or fold it again. New file: ClipboardVersionsDialog.java (ClipboardHistoryPage.showHistory now calls it).
+- Not compiled / not tested on the phone.
+
+v1.0.20u01 (versionCode 102001) - 2026-12-13
+- New version format: versionName "v1.0.20u01", versionCode 102001 (the update number goes in the last two digits).
+- AI_VERSIONING_README.txt added: tells any assistant to step the update number on every change and to keep this changelog.
+- This changelog started here. Earlier changes were not written down.

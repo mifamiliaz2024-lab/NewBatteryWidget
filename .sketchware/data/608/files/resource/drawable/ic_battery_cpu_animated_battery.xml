@@ -1,0 +1,6 @@
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_battery_cpu">
+    <target
+        android:name="charge"
+        android:animation="@animator/anim_charge_level"/>
+</animated-vector>

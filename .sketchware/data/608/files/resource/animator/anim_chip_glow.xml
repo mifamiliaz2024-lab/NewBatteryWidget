@@ -1,0 +1,8 @@
+<objectAnimator xmlns:android="http://schemas.android.com/apk/res/android"
+    android:propertyName="strokeColor"
+    android:valueFrom="#FFFFFF"
+    android:valueTo="#38D9F5"
+    android:valueType="colorType"
+    android:duration="1400"
+    android:repeatCount="-1"
+    android:repeatMode="reverse"/>
